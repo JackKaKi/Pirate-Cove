@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<SaveData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <saved>false</saved>
+  <money>0</money>
+  <currentLevel>LevelTutorialScene</currentLevel>
+  <health>0</health>
+  <lobbyFrab>false</lobbyFrab>
+  <coins />
+  <skulls>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+  </skulls>
+  <maps>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+  </maps>
+  <keys>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+  </keys>
+  <potions>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+  </potions>
+  <doors>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+  </doors>
+  <finishedLevels>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+    <int>0</int>
+  </finishedLevels>
+  <hasSword>false</hasSword>
+</SaveData>
